@@ -1,0 +1,4 @@
+*.ps1 text eol=crlf
+*.cmd text eol=crlf
+*.cjs text eol=crlf
+*.jsonl text eol=crlf
